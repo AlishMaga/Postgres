@@ -1,0 +1,74 @@
+<!-- public/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Member Management</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Library Management System</h1>
+        <p>Manage members, librarians, authors, and books efficiently</p>
+      </div>
+
+      <div class="content">
+        <div class="section members-section">
+          <h1>Member Management</h1>
+          <button
+            class="toggle-button"
+            onclick="toggleList('member-list', this)"
+          >
+            Show Member List
+          </button>
+          <ul id="member-list"></ul>
+
+          <h2>Add New Member</h2>
+          <form id="add-form">
+            <div class="form-row">
+              <input
+                type="number"
+                name="member_id"
+                placeholder="Member ID"
+                required
+              />
+              <input type="text" name="name" placeholder="Full Name" required />
+            </div>
+            <div class="form-row">
+              <input type="date" name="join_date" required />
+              <input
+                type="tel"
+                name="phone"
+                placeholder="Phone Number"
+                required
+              />
+            </div>
+            <button type="submit" class="add-button">Add Member</button>
+          </form>
+
+          <h2>Update Phone Number</h2>
+          <form id="update-form">
+            <div class="form-row">
+              <input
+                type="number"
+                name="member_id"
+                placeholder="Member ID"
+                required
+              />
+              <input
+                type="tel"
+                name="phone"
+                placeholder="New Phone Number"
+                required
+              />
+            </div>
+            <button type="submit" class="update-button">Update Phone</button>
+          </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+
